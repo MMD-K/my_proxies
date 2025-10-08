@@ -1,0 +1,3 @@
+# ignore pull push files
+.pull
+.push
